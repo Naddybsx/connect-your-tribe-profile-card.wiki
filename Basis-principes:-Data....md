@@ -68,7 +68,7 @@ console.log(names[1]);  // Geeft "Sascha" weer, omdat het op index 1 staat.
 
 - `Dynamisch en flexibel:` Arrays zijn ideaal als je een lijst met `vergelijkbare gegevens` hebt, zoals een lijst met namen, nummers of objecten. Je kunt er gemakkelijk items aan toevoegen, verwijderen of bewerken.
 
-`_Samen vormen objecten en arrays de basis van hoe data wordt georganiseerd in JSON. Door objecten te gebruiken, kun je gedetailleerde informatie over één item opslaan. Door arrays te gebruiken, kun je een verzameling van deze items opslaan en beheren._`
+_Samen vormen objecten en arrays de basis van hoe data wordt georganiseerd in JSON. Door objecten te gebruiken, kun je gedetailleerde informatie over één item opslaan. Door arrays te gebruiken, kun je een verzameling van deze items opslaan en beheren._
 
 
 ***
