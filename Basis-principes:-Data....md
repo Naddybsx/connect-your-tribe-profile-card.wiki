@@ -89,19 +89,19 @@ Query parameters zijn extra stukjes informatie die je aan het einde van een URL 
 ### `1. Basis URL`
 Dit is het hoofdadres van de server of API
 
-```
+```JSON
 https://fdnd.directus.app/items/person/
 ```
 ### `2. Toevoegen van een vraagteken`
 Na het basisadres voeg je een vraagteken toe om aan te geven dat er extra informatie volgt.
 
-```
+```JSON
 https://fdnd.directus.app/items/person/?
 ```
 ### `3. Definieren van de parameter`
 Je specificeert welke informatie je wilt opvragen door een parameter toe te voegen. Bvb, als je data wilt van het item met id 80, kun je het volgende toevoegen:
 
-```
+```JSON
 filter={"id":80}
 ```
 Dit vertelt de server, geef me alleen de gegevens waar het id gelijk is aan 80.
@@ -109,7 +109,7 @@ Dit vertelt de server, geef me alleen de gegevens waar het id gelijk is aan 80.
 ### `4. Samenvoegen`
 Tot slot kan je de basis URL combineren met de query parameter:
 
-```
+```JSON
 https://fdnd.directus.app/items/person/?filter={"id":80}
 ```
 Wanneer je deze URL bezoekt, leest de server de query parameter en stuurt alleen de relevante data terug.
