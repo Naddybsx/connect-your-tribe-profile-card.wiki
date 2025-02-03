@@ -1,5 +1,9 @@
 # Basis principes: Data...
 
+- [Introducing JSON (MDN)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
+- [Working with JSON (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
+- [Directus query parameters](https://directus.io/docs/guides/connect/query-parameters)
+
 ***
 ## JSON: Het dataformaat
 ### Wat is JSON?
@@ -56,7 +60,7 @@ Deze array is een lijst waarin elk item een object is met informatie over een pe
 - `Geordende lijst`:` De items in een array staan in een vaste volgorde, en je kunt elk item ophalen met behulp van zijn positie(index). In JS begint de telling bij 0.
 - `Toegang tot items:` Je kunt een specifiek item opvragen door zijn positie in de array aan te geven.
 
-```JSON
+```JavaScript
 const names = ["Nadira", "Sascha", "Akiko"];
 console.log(names[1]);  // Geeft "Sascha" weer, omdat het op index 1 staat.
 
@@ -66,14 +70,51 @@ console.log(names[1]);  // Geeft "Sascha" weer, omdat het op index 1 staat.
 
 `_Samen vormen objecten en arrays de basis van hoe data wordt georganiseerd in JSON. Door objecten te gebruiken, kun je gedetailleerde informatie over één item opslaan. Door arrays te gebruiken, kun je een verzameling van deze items opslaan en beheren._`
 
-[Introducing JSON (MDN)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
-[Working with JSON (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-
 
 ***
 
-## Parameters
+## Parameters: gericht data ophalen
 ### Wat is een parameter?
 Een parameter is in het algemeen een variabele of een stuk informatie dat wordt gebruikt om iets te specificeren of aan te passen. Een parameter informeert in principe een functie over specifieke waarden, ze bepalen hoe het eindresultaat eruit komt te zien.
 
 ### Wat zijn query parameters?
+Query parameters zijn extra stukjes informatie die je aan het einde van een URL toevoegt. Ze geven de server instructies over welke specifieke gegevens je wilt ontvangen.
+
+- Query parameters worden toegevoegd aan een URL na een vraagteken (?)
+- Meerdere parameters worden gescheiden door een ampersand (&)
+- Elke parameter bestaat uit een naam en waarde, vb: `id=80` of `filter={"id":80}`.
+
+### Hoe werken query parameters stap voor stap?
+
+### `1. Basis URL`
+Dit is het hoofdadres van de server of API
+
+```
+https://fdnd.directus.app/items/person/
+```
+### `2. Toevoegen van een vraagteken`
+Na het basisadres voeg je een vraagteken toe om aan te geven dat er extra informatie volgt.
+
+```
+https://fdnd.directus.app/items/person/?
+```
+### `3. Definieren van de parameter`
+Je specificeert welke informatie je wilt opvragen door een parameter toe te voegen. Bvb, als je data wilt van het item met id 80, kun je het volgende toevoegen:
+
+```
+filter={"id":80}
+```
+Dit vertelt de server, geef me alleen de gegevens waar het id gelijk is aan 80.
+
+### `4. Samenvoegen`
+Tot slot kan je de basis URL combineren met de query parameter:
+
+```
+https://fdnd.directus.app/items/person/?filter={"id":80}
+```
+Wanneer je deze URL bezoekt, leest de server de query parameter en stuurt alleen de relevante data terug.
+
+
+
+
+
